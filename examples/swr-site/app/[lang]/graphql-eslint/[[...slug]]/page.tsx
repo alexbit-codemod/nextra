@@ -54,7 +54,7 @@ type PageProps = Readonly<{
   }>
 }>
 
-export default async function Page(props: PageProps) {
+export default async function Page(props: PageProps<"/[lang]/graphql-eslint/[[...slug]]">) {
   const params = await props.params
   const route = params.slug?.join('/') ?? ''
   const filePath = mdxPages[route]
